@@ -12,11 +12,14 @@ Ovim uputama objasniti kako, koristeči pandoc, pretvoriti Markdown datoteku u H
 
 ## Koraci
 
-1. Kopirajte ime vašeg Markdown dokumenta.
-2. Upišite "cmd" (bez natuknica) u gornjem dijelu file explorera gdje piše putanje mape.
-3. Otvorite terminal u istoj mapi kao vaš dokument.
-4. Izvedite naredbu `bash pandoc -s <ime_dokumenta> -o <ime_novog_dokumenta>`.
-5. Otvorite svoj novi html dokument.
+1. Skinite pandoc.
+2. Otvorite start i upišite "Environment variables" (ovisi o jeziku)
+3. Uredite PATH varijablu da sadrži putanje gdje ste skinuli pandoc.
+4. Kopirajte ime vašeg Markdown dokumenta.
+5. Upišite "cmd" (bez natuknica) u gornjem dijelu file explorera gdje piše putanje mape.
+6. Otvorite terminal u istoj mapi kao vaš dokument.
+7. Izvedite naredbu `bash pandoc -s <ime_dokumenta> -o <ime_novog_dokumenta>`.
+8. Otvorite svoj novi html dokument.
 
 ## Očekivani rezultat
 
