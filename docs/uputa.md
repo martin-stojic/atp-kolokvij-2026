@@ -8,6 +8,7 @@ Ovim uputama objasniti kako, koristeči pandoc, pretvoriti Markdown datoteku u H
 
 1. Uređivač Markdown dokumenta
 2. Pandoc
+3. Terminal otvoren u istoj mapi kao dokument
 
 ## Koraci
 
