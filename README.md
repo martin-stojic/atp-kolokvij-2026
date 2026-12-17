@@ -9,4 +9,4 @@ uz očuvanje strukture i oblikovanja dokumenta.
 |Datum|17.12.2026|
 |Verzija Pandoca|pandoc 3.15|
 
-[Upute za pretvaranje Markdown dokumenta u html dokument.](docs/upute.md)
+[Upute za pretvaranje Markdown dokumenta u html dokument.](docs/uputa.md)
